@@ -1,0 +1,7 @@
+/target
+/models
+/.fastembed_cache
+**/*.bin
+**/*.rs.bk
+.DS_Store
+.env

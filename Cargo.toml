@@ -1,0 +1,27 @@
+[package]
+name = "rag-engine-sdk"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+fastembed = "4.0"
+serde = { version = "1.0", features = ["derive"] }
+openssl = { version = "0.10", features = ["vendored"] }
+async-trait = "0.1"
+instant-distance = "0.6"
+petgraph = "0.6"
+lopdf = "0.33"
+docx-rs = "0.4.19"
+scraper = "0.20"
+readability-rs = "0.5.0"
+regex = "1.10"
+url = "2.5"
+candle-core = "0.8.2"
+candle-nn = "0.8.2"
+candle-transformers = "0.8.2"
+tokenizers = "0.21"
+hf-hub = "0.4.1"
+serde_json = "1.0"
+bincode = "1.3"
